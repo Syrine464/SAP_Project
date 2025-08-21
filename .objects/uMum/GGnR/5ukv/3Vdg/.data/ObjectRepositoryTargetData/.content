@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wTHuHYMCKUmdVvjtsISglA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="86c872a8-de09-4b46-95f0-13907340f9ea" CvTextArea="20, 97, 157, 15" CvTextArgument="= Valeur individuelle" CvType="Text" DesignTimeRectangle="20, 97, 157, 15" ElementType="Text" Guid="676d5861-7d1d-4ec8-939a-549569365adb" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Gestion des options de sélection' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8825d7c678efd67d59bb1211cc44fd17.png" xmlns="">0EhOitq2lZ0q7eE2DyA_yZw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

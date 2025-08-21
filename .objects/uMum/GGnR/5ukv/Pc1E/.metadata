@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Nom de table(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Pc1EY82l_kqnCUpLGa6CXw",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/Pc1EY82l_kqnCUpLGa6CXw",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/5ukv6t9Nw0yCd6c4CoNTrA",
+  "Created": "2025-08-14T13:09:30.1824433Z",
+  "Updated": "2025-08-14T13:09:30.1824433Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

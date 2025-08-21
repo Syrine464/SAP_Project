@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9KHsuzsUrkqRO_NoI9a-RA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="200, 237, 129, 25" ElementType="InputBox" FullSelectorArgument="&lt;sap id='usr/ctxtEVERD-VERTRAG' /&gt;" Guid="8f70728d-4d7f-408e-8e60-0606ee87fc1f" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat : écran initial' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c49f15df9d97f5708a3dc34be51c3c4a.png" xmlns="">02fGzRo6j9Ue7HrJNn0KTag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

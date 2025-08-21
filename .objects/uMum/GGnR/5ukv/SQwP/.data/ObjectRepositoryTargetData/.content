@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hqKmd_6Vx0OgdSl63dvvQQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b7681361-8da1-4aef-8916-8a5580b58b84" CvElementArea="370, 291, 29, 24" CvType="InputBox" DesignTimeRectangle="370, 291, 29, 24" ElementType="InputBox" Guid="7c3d90f8-ec01-425b-bf74-39af5b6a72a6" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser - table EVER : écran de sélection' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b7681361-8da1-4aef-8916-8a5580b58b84" CvTextArea="52, 295, 113, 16" CvTextArgument="MotBlocCalcFact" CvType="Text" DesignTimeRectangle="52, 295, 113, 16" ElementType="Text" Guid="087b8baa-c81d-4a03-98bf-0072fe38c350" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="61b5662984ab4df2dc8f2a648e0e09c7.png" xmlns="">0JkrhndqpV0mX1KkhtvFFcg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

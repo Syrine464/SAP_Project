@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Copyright",
+  "Type": "Element",
+  "Id": "GRoTep4PkkG0p2AfeY7v8w",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/GRoTep4PkkG0p2AfeY7v8w",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/Fn_GlYwB2kOMCRwFtDlKgA",
+  "Created": "2025-08-19T13:49:46.0167383Z",
+  "Updated": "2025-08-19T13:49:46.0167383Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bhJoghx23EaauoqtEgOflA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="4, 390, 319, 26" ElementType="Toolbar" FullSelectorArgument="&lt;wnd cls='Custom Container Class' idx='2' title='Custom  Container' /&gt;&lt;wnd ctrlid='1000' title='Control  Container' /&gt;&lt;wnd cls='SysPager' title='SAPPagerForToolbar' /&gt;&lt;wnd cls='ToolbarWindow32' /&gt;" Guid="a020f448-d65f-4024-a068-ee984092e9ec" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Gestion des options de sélection' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="59ad72066798169c726cad185a98124a.png" xmlns="">07hbADGI0wECUZAS6LsvexQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

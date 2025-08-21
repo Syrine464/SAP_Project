@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button 'Button Suite (Entrée)'",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "pS9-VyxRb0u3hNtcOIXvsw",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/pS9-VyxRb0u3hNtcOIXvsw",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/Fn_GlYwB2kOMCRwFtDlKgA",
+  "Created": "2025-08-19T13:41:55.8037536Z",
+  "Updated": "2025-08-19T13:41:55.8037536Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

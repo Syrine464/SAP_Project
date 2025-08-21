@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3FTCrUDZ3UmSu9uhmhTLZA" Reference="C1Rgj-MlpEOsuF2ADk-k9w/QZ8Ie5qAWE2cJEesB3Xs1A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4b96ac74-e470-49a3-8f26-d7d21c83bc12" CvTextArea="245, 108, 22, 16" CvTextArgument="IB1" CvType="Text" DesignTimeRectangle="241, 108, 26, 16" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlid='2015062768' /&gt;&lt;wnd ctrlid='5002' title='myContainer' /&gt;&lt;wnd ctrlid='1008' /&gt;&lt;ctrl name='IB1' role='list item' /&gt;" Guid="9b73bdd9-933d-4ae2-aab9-241d2ad775ed" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 800' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4b96ac74-e470-49a3-8f26-d7d21c83bc12" CvTextArea="245, 108, 22, 16" CvTextArgument="IB1" CvType="Text" DesignTimeRectangle="218, 106, 3160, 23" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd ctrlid='2015062768' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='5002' title='myContainer' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;wnd ctrlid='1008' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;ctrl name='IB1' role='list item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='IB1' /&gt;" Guid="340e86da-ca38-47b5-b757-21c7cc97351e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7bf948c7571e35980bbebf6087257c01.png" xmlns="">0n-SDNt3P_UKK3HMAjv_XSw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

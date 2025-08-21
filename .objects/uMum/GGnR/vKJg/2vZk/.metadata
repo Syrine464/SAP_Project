@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Jobs(1)",
+  "Type": "Element",
+  "Id": "2vZk5emMSEypK60xY4zaQQ",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/2vZk5emMSEypK60xY4zaQQ",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/vKJgdNf4fEi3DZCSHgrFLQ",
+  "Created": "2025-08-19T16:00:27.6046468Z",
+  "Updated": "2025-08-19T16:00:27.6046468Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

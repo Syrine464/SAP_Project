@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GMqTKyixeEGi5xuV8xLp3w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sap.iliadeconsulting.com/sap/bc/webdynpro/sap/dba_cockpit" CVScreenId="5890ec39-1af6-41ca-bc0e-becf26ff9125" CvElementArea="809, 13, 24, 23" CvType="CloseButton" DesignTimeRectangle="793, 1, 58, 50" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Connexion - Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Fermer' role='push button' /&gt;" Guid="40682627-7523-418e-94c8-aac30b07ada6" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Connexion - Personnel – Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8b86fb4674e16a77b67c959283ec1610.png" xmlns="">0-I_wCsfu2UCDmezhyCOJ4A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

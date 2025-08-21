@@ -1,0 +1,887 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Workflow2" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="Workflow2_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.Activities.System.Orchestrator.Mail</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.WorkflowEvents.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Workflow2" sap:VirtualizedContainerService.HintSize="1038,15890.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1019.2,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Arrête le dernier processus SAP ouvert&quot;]" />
+    <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill the previous Process of SAP" sap:VirtualizedContainerService.HintSize="1019.2,166.4" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="C:\Program Files\SAP\FrontEnd\SAPGUI\saplogon.exe" />
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1019.2,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;lancement de l'apllication SAP&quot;]" />
+    <uix:NSAPLogon AttachMode="ByInstance" DisplayName="SAP Logon" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="1019.2,15352" sap2010:WorkflowViewState.IdRef="NSAPLogon_2" IsDisplayNameAuto="True" ScopeGuid="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V2">
+      <uix:NSAPLogon.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="985.6,15141.6" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Default="100" Name="strClientSap" />
+              <Variable x:TypeArguments="x:String" Default="iliade" Name="strUserName" />
+              <Variable x:TypeArguments="x:String" Default="Mogador75" Name="strSapPassword" />
+              <Variable x:TypeArguments="x:String" Default="FR" Name="strSapLanguage" />
+              <Variable x:TypeArguments="x:String" Name="strSqlRequete" />
+              <Variable x:TypeArguments="sd:DataTable" Name="TabContractsBloques" />
+              <Variable x:TypeArguments="sd:DataTable" Name="TabVertrag" />
+              <Variable x:TypeArguments="x:String" Name="testdtable" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;SAP login &quot;]" />
+            <uix:NSAPLogin Client="[strClientSap]" DisplayName="SAP_Login" sap:VirtualizedContainerService.HintSize="952,353.6" sap2010:WorkflowViewState.IdRef="NSAPLogin_5" Language="[strSapLanguage]" Option="Single" Password="[strSapPassword]" Username="[strUserName]" Version="V5" />
+            <uix:NCheckState DisplayName="Fermeture de la fenetre d'entree" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="952,756" sap2010:WorkflowViewState.IdRef="NCheckState_9" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Timeout="3" Version="V5">
+              <uix:NCheckState.IfExists>
+                <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,505.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Continuer cette procédu…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,225.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="97d742ff-8a7c-4f90-b89a-1ddb8a170b85" ContentHash="H3qVbB0wsUSWKBa-AU5sUQ" CvElementArea="4, 312, 19, 20" CvType="RadioButton" DesignTimeRectangle="4, 312, 19, 20" ElementType="RadioButton" Guid="9d18e9a2-ac00-466b-8145-04528dcbc755" InformativeScreenshot="eb53dc290260f5d4c0e56e3b434ecbaf.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/UTS7H8GhmES-xgkA0HxLmA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Info licence en cas de connexion multiple' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="97d742ff-8a7c-4f90-b89a-1ddb8a170b85" CvTextArea="23, 313, 526, 19" CvTextArgument="Continuer cette procédure de connexion sans quitter les sessions ouvertes." CvType="Text" DesignTimeRectangle="23, 313, 526, 19" ElementType="Text" Guid="86881ea5-ccf8-425e-bf39-548edc7a67d4" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset X="-1" />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'unchecked(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,218.4" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                    <uix:NClick.MouseButton>
+                      <InArgument x:TypeArguments="uix:NMouseButton">
+                        <Literal x:TypeArguments="uix:NMouseButton" sap2010:WorkflowViewState.IdRef="Literal`1_1" />
+                      </InArgument>
+                    </uix:NClick.MouseButton>
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="0bc87875-6fba-4163-bfb3-bf2f34d4c978" ContentHash="p74DKN8KXEqNlFxZwynxSA" CvElementArea="773, 677, 28, 29" CvType="Button" DesignTimeRectangle="776, 680, 26, 26" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='400' title='AppToolbar' /&gt;&lt;wnd ctrlid='111' /&gt;" Guid="6c52f8d2-1e21-4436-9de6-c734694dbe8e" InformativeScreenshot="3dd782c5fdda4b51a864c1ecc9149f6f.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/2yq6mlGxjk-DjN2oxuPpcg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Info licence en cas de connexion multiple' idx='*' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                </Sequence>
+              </uix:NCheckState.IfExists>
+              <uix:NCheckState.IfNotExists>
+                <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,91.2" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </uix:NCheckState.IfNotExists>
+              <uix:NCheckState.Target>
+                <uix:TargetAnchorable ContentHash="nbEyjIGgXkGm7ke1xFbPxw" DesignTimeRectangle="0, 30, 838, 639" FullSelectorArgument="&lt;wnd ctrlid='101' /&gt;" Guid="021dfff5-d5e2-42a8-8fdd-d1ef0f7f7bdf" InformativeScreenshot="c2fd5a6fc6afe7d6aead7aae3494ff03.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/RY1eeLYKn0qcxbxDoBxuLQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Info licence en cas de connexion multiple' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NCheckState.Target>
+            </uix:NCheckState>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="952,218.4" sap2010:WorkflowViewState.IdRef="CommentOut_10">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,108" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NCheckState DisplayName="Check App State 'Copyright'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NCheckState_8" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Timeout="3" Version="V5">
+                    <uix:NCheckState.IfExists>
+                      <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,280" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button Suite (Entrée)(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,218.4" sap2010:WorkflowViewState.IdRef="NClick_10" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable ContentHash="6v-oNsbfikCpRHE9x3S8CA" DesignTimeRectangle="444, 545, 26, 26" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[0]/btn[0]' /&gt;" Guid="3f5b1b5a-633c-4848-ad78-f81b4158f939" InformativeScreenshot="9630826c46d125fed1fb8400f6aa3e19.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/8SMrBzHVVkySfH0Xp7qIww" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Copyright' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                        </uix:NClick>
+                      </Sequence>
+                    </uix:NCheckState.IfExists>
+                    <uix:NCheckState.IfNotExists>
+                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,91.2" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </uix:NCheckState.IfNotExists>
+                    <uix:NCheckState.Target>
+                      <uix:TargetAnchorable ContentHash="uaQ8oR1wfk23EYGo_3nBIg" DesignTimeRectangle="0, 0, 478, 579" Guid="8da6c695-faac-4a7d-923c-6b048b16a195" InformativeScreenshot="d72852ede1b618446928845a1962defc.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/GRoTep4PkkG0p2AfeY7v8w" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Copyright' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                    </uix:NCheckState.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NCheckState>
+                </Sequence>
+              </ui:CommentOut.Body>
+            </ui:CommentOut>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;Exécution de la transaction NST04 dans SAP&quot;]" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Premier_click_pour _la _transaction_/nst04" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,225.6" sap2010:WorkflowViewState.IdRef="NClick_11" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="BqcyPpI9IUa2OEBey3rmtw" DesignTimeRectangle="71, 51, 181, 27" ElementType="InputBox" FullSelectorArgument="&lt;sap id='tbar[0]/okcd' /&gt;" Guid="95ef7f08-1658-47e1-9b04-9707972243fa" InformativeScreenshot="2c0cd29217b8c2728b9607e8922e1ecd.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/EbgBm-IXg0GrkIqxLjkKHw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP Easy Access' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Ecrire_/nst04" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Text="/NST04" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable ContentHash="yXSROqBJy0KEOWySfgCZlw" DesignTimeRectangle="71, 51, 181, 27" ElementType="InputBox" FullSelectorArgument="&lt;sap id='tbar[0]/okcd' /&gt;" Guid="42de7fa7-3d67-404b-9779-94d5efcbfeea" InformativeScreenshot="f69611a589040a1c8a73d7edb48901cd.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/IGRQtvOyikKGIwilEWasiQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP Easy Access' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Button Enter_/nst04" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NKeyboardShortcuts.VerifyOptions>
+            </uix:NKeyboardShortcuts>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;Fermeture_De_PageWebSAP&quot;]" />
+            <uix:NCheckState DisplayName="Fermeture_De_PageWebSAP" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="952,706.4" sap2010:WorkflowViewState.IdRef="NCheckState_5" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+              <uix:NCheckState.IfExists>
+                <Sequence DisplayName="Page_Web_Apparue" sap:VirtualizedContainerService.HintSize="449.6,456" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,176" sap2010:WorkflowViewState.IdRef="LogMessage_8" Message="[&quot;Exit de la page web SAP &quot;]" />
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Button Exit de page web SAP" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,218.4" sap2010:WorkflowViewState.IdRef="NClick_12" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="3f73f55b-6218-48d0-a69c-34e01730eeed" ContentHash="1kymuT4FNkCuMaxcE5Lduw" CvElementArea="809, 13, 24, 23" CvType="CloseButton" DesignTimeRectangle="793, 1, 58, 50" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Connexion - Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Fermer' role='push button' /&gt;" Guid="9dc2b4f3-99e8-46b9-9e56-8fc4ad4e6d94" InformativeScreenshot="7214146fa9629bc28e45ff6375efaae3.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/4CVdezSSY0eC77F82X9uog" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Connexion et 3 pages de plus - Personnel – Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                </Sequence>
+              </uix:NCheckState.IfExists>
+              <uix:NCheckState.IfNotExists>
+                <Sequence DisplayName="Page_Web_N'est_Pas_Apparue" sap:VirtualizedContainerService.HintSize="449.6,230.4" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,168.8" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[&quot;La page web de SAP n’a pas été affichée&quot;]" />
+                </Sequence>
+              </uix:NCheckState.IfNotExists>
+              <uix:NCheckState.Target>
+                <uix:TargetAnchorable ContentHash="MQahAK3mHEaaY5x8F3Au3Q" DesignTimeRectangle="8, 0, 843, 527" FullSelectorArgument="&lt;ctrl name='Connexion - Microsoft Edge' role='pane' /&gt;&lt;ctrl idx='3' role='pane' /&gt;" Guid="5ce31acd-39ea-4bf5-b64a-6a475c87d569" InformativeScreenshot="fab9bd5a9052e975f4cb6105bdcadbe5.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/Gk-FKePEw0-ga-HYW6sPPw" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Connexion et 3 pages de plus - Personnel – Microsoft​ Edge' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NCheckState.Target>
+            </uix:NCheckState>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Info" Message="[&quot;Passer a SAP GUI&quot;]" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click_Passer_a_SAP_GUI" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,225.6" sap2010:WorkflowViewState.IdRef="NClick_14" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="mYUkaYRqvkygAvmY14ZzsQ" DesignTimeRectangle="36, 139, 143, 26" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[1]/btn[5]' /&gt;" Guid="3ed018a9-d2aa-43ec-a762-bda6e0d84c22" InformativeScreenshot="2bf9aa893bf190f314f5d6c020d05420.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/W5I7RP5s3E-QBdgBrxwVUA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cockpit DBA' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Button 'Button 'Passer à SAP GUI''" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Target>
+                    <uix:TargetAnchorable ContentHash="_WEffxdiRUCHFDHZWPhNkw" DesignTimeRectangle="36, 139, 143, 26" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[1]/btn[5]' /&gt;" Guid="c8f1df25-5674-4f5c-b3c6-c549ef714c29" InformativeScreenshot="2bf9aa893bf190f314f5d6c020d05420.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/1l4Ld5Uo2U6BLLLwuf8MMg" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cockpit DBA' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                  </uix:VerifyExecutionOptions.Target>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;Passage à l’étape Diagnostic après l’éditeur SQL&quot;]" />
+            <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Button_Click_Diagnostic " HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,225.6" sap2010:WorkflowViewState.IdRef="NClick_19" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="mK6JhEfoqk2smHXynC-JTA" DesignTimeRectangle="94, 371, 45, 27" FullSelectorArgument="&lt;sap id='shellcont[1]/shell/shellcont[1]/shell' relpath='Jobs' /&gt;&lt;sap itemId='Task' /&gt;" Guid="a9881944-5a51-481e-bd4d-c24671bd997c" InformativeScreenshot="995b2b10cf309528487c524af92ec784.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/2vZk5emMSEypK60xY4zaQQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Aperçu' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Element 'Element 'Jobs'(1)'" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Target>
+                    <uix:TargetAnchorable ContentHash="8YkRby7jCEC71PgC3dMfmg" DesignTimeRectangle="94, 371, 45, 27" FullSelectorArgument="&lt;sap id='shellcont[1]/shell/shellcont[1]/shell' relpath='Jobs' /&gt;&lt;sap itemId='Task' /&gt;" Guid="6dcea13b-981a-44bd-8047-5ea879b9adca" InformativeScreenshot="be42ac9a554f153b6575525fe4a92e99.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/LxShhP4ZTUidR9ZVnGfMtw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Aperçu' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                  </uix:VerifyExecutionOptions.Target>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Button_Click_Editeur_SQL " HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,252" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" Shortcuts="[d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(F2)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NKeyboardShortcuts.VerifyOptions>
+            </uix:NKeyboardShortcuts>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_12" Message="[&quot;Affectation de la requête SQL à la variable strSqlRequete&quot;]" />
+            <Assign DisplayName="Affectation_ SQL_code_dans_un_ariable " sap:VirtualizedContainerService.HintSize="952,115.2" sap2010:WorkflowViewState.IdRef="Assign_2">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[strSqlRequete]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String" xml:space="preserve">[String.Join(Environment.NewLine, {
+"SELECT DISTINCT ",
+"       eanl.ANLAGE,",
+"       ever.VERTRAG,",
+"       FKKVK.VKONT,",
+"       ever.ABRSPERR,",
+"       ever.MANOUTSORT",
+"FROM EANL eanl",
+"INNER JOIN EVER ever ON ever.ANLAGE = eanl.ANLAGE",
+"INNER JOIN FKKVK fkkvk ON fkkvk.VKONT = ever.VKONTO",
+"WHERE ever.ABRSPERR &lt;&gt; '' or ever.MANOUTSORT &lt;&gt; '';"
+})]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_14" Level="Info" Message="[&quot;Sélection et suppression du contenu du champ SQL Editeur&quot;]" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click_Editeur_SQL" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,225.6" sap2010:WorkflowViewState.IdRef="NClick_17" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="7aZOSTQ89UiuGGgErhd8zw" DesignTimeRectangle="504, 328, 1389, 566" FullSelectorArgument="&lt;sap id='usr/tabsSQL/tabpINPUT/ssubINPUT_REF1:SAPLSHDBCCMS:0109/cntlSQL_INPUT_CONT_HDB/shellcont/shell' /&gt;" Guid="d2c533e6-7bd1-4341-b173-190b8d950629" InformativeScreenshot="c8de29eb3d205cdf463a0dcdfb063c60.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/1OrG0fYh9UeTOokS1wzIBw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Editeur SQL' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Element 'Element 'Shell shell''" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Target>
+                    <uix:TargetAnchorable ContentHash="LtzVkcK3m0W5GC1fzFQAtw" DesignTimeRectangle="504, 328, 1389, 566" FullSelectorArgument="&lt;sap id='usr/tabsSQL/tabpINPUT/ssubINPUT_REF1:SAPLSHDBCCMS:0109/cntlSQL_INPUT_CONT_HDB/shellcont/shell' /&gt;" Guid="7d277dcb-5b3e-44fe-b9fa-82d4650d3674" InformativeScreenshot="97c5fd999e77754ac55cdb5500776f2f.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/PC02kzCXXkq7BQ3aiZKm5g" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Editeur SQL' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                  </uix:VerifyExecutionOptions.Target>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Button_Suppr_SQL_Code_Précédent" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][k(del)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NKeyboardShortcuts.VerifyOptions>
+            </uix:NKeyboardShortcuts>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_16" Level="Info" Message="[&quot;Copie et collage du code SQL dans l’éditeur&quot;]" />
+            <uix:NSetClipboard DisplayName="Copier_SQL_Code " HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,122.4" sap2010:WorkflowViewState.IdRef="NSetClipboard_2" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Text="[strSqlRequete]" Version="V5" />
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Coller_SQL_Code" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NKeyboardShortcuts.VerifyOptions>
+            </uix:NKeyboardShortcuts>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click _Exécuter_SQL_Code" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="952,225.6" sap2010:WorkflowViewState.IdRef="NClick_18" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="jri63Bu2GEaXp-5DJPMt4Q" DesignTimeRectangle="292, 139, 103, 26" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[1]/btn[8]' /&gt;" Guid="b7abdfb7-04a6-4027-8966-9813ec03b85a" InformativeScreenshot="39c95e327b9eaf65610221d6d6581f62.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/vZWb53ktAECRnJzp9XD4Fw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Editeur SQL' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Button 'Button 'Exécuter''" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Target>
+                    <uix:TargetAnchorable ContentHash="54kdrWRDPUu7sX0C5c5zTQ" DesignTimeRectangle="292, 139, 103, 26" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[1]/btn[8]' /&gt;" Guid="fef9a79c-0b41-4d8b-9bd2-28c395fc7e96" InformativeScreenshot="597c7b755fe307c4b79e7d704d839e23.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/siDzO1vpfUiOHGeNbMzcHw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Editeur SQL' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                  </uix:VerifyExecutionOptions.Target>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_17" Level="Info" Message="[&quot;Extraction du Tab SQL/insertion dans TabContractsBloques&quot;]" />
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Editeur_SQL_Page" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="952,543.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="d20d512e-50ca-4957-bb4e-627a4b048ce7" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,244" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[TabContractsBloques]" DisplayName="Extraction_SQL_Tab" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='ANLAGE' ReferenceIdx='0' Name='ANLAGE'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='VERTRAG' ReferenceIdx='1' Name='VERTRAG'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='VKONT' ReferenceIdx='2' Name='VKONT'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='ABRSPERR' ReferenceIdx='3' Name='ABRSPERR'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='MANOUTSORT' ReferenceIdx='4' Name='MANOUTSORT'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest' /&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,182.4" sap2010:WorkflowViewState.IdRef="NExtractData_5" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="d20d512e-50ca-4957-bb4e-627a4b048ce7" Version="V5">
+                      <uix:NExtractData.Target>
+                        <uix:TargetAnchorable ContentHash="U-c1T8Q5DESfaGKYvYLjAg" DesignTimeRectangle="504, 328, 1389, 566" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;sap id='usr/tabsSQL/tabpOUTPUT/ssubOUTPUT_REF1:SAPLSHDBCCMS:0110/cntlSQL_OUTPUT_CONT_HDB/shellcont/shell' /&gt;" Guid="5ece46ce-d226-4159-846a-d07d1da38c36" InformativeScreenshot="6e44aba14610102ab6dc5d3a329f0349.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/BXyFGhQ0DkOCCmJDJ3zn8A" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Editeur SQL' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" />
+                      </uix:NExtractData.Target>
+                    </uix:NExtractData>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="-9, -9, 1938, 1038" ContentHash="ajshzQbKLEWlUJfxnMZKNQ" FilePath="C:\Program Files\SAP\FrontEnd\SAPGUI\saplogon.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAMqSURBVFhH7ZVbSJNhGMc9pKmjIkhJ8NVC19xFZbSLHGaKOPWqsCSwtCy8iNSKvEiT5rSL1Knbl+KJ8tumbh5ybaLO49RM3eak7KAIEitsIOZVYRp7iO+z1A0nHibu4vvB/3Lffjzv+39eBwcKCgoKCvtGJ/Dw0ha7e9thjmqL3V0cJqXsgQbRnQlxdapdpBa/O9EnufzZKEN1X0UeXg7tkiRDkGAIUKF+z3OsUAccTLkgw5MGvsjOsMkjtifBCGHrkgxPUuMZ9PDMeO99diUYibVBE57YL8lihPp5ubiulGSvBX0LR+G8oMekEseO9RYx2IcPODutyJkJ8vXAFOghokwHMaUjEFM6bLNElwxDiOAt+OcPAirQmclFClv+tIiu6t5XnQwwE/vPquAoXBKNw5hhHozzv2yasakZuP+iB45z21cEiUJEYcpFafWtnuZceqjF3FZZKxgnHgfD3E+wFSaTCYyz85BRqQBmuhhQrhoQX7c8OaxlUYrf7pmWsiJYDNpyIdZjNwVnjHPwEJNBwIOXgHK6ARVoyemFCrvglShBU/eEfoFz9qDrIZqzpdYquyFoMgF8M85BalEd+KdVAHraR04OkZNrBZU4VmuQBgVhKX4bmP3D1oLEsX6f/QFZlXI4kVIGKKeL/DZx58KEqqVm/JpGX85gWXpYxZaCy3LzkFnRDIy0SkC8TnJyfmQhFL8b8RvqxuzA4P0ujpYa1lkrGFWlB4VuGoY+TsPQh62n/90UPK5UAuNeBSCuClCBhrxzkULlUm11ci/xQvgcWbOEN8PaPUjnjwA7TwUhOQ0QwqvfctjceghIrwHE6wKUrwVf/iiECTtAjse/kXFPhCNPV+tttYbZS8IfBZQ3Aj7PhrYd4vfkriPlOqFNHPdpuIR5mubmZG3TbcxuPHXEnuNgyiW5KH5g+DnzVFM23fJvN4+tBYlCcDDFQi2e3Cvj0sNobo5baMQ62FKQmByxShrxRHX1I/r27pwl3ZIEQzTWDeeKB3aci9hrkOPXNQ28wGAfzy221RqT0rCabnHCYIf45o4zKLki15cHstxcdnisFBQUFBQUNuMv6XLR6jqspWkAAAAASUVORK5CYII=" InformativeScreenshot="c3e3705d61a3f4e6d7977d3a857c636b.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/YK0j-NYOx0WSmTNq0hzESQ" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Editeur SQL' /&gt;" Version="V2" />
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_18" Level="Info" Message="[&quot;Ajout de la colonne Statut dans TabContractsBloques &quot;]" />
+            <ui:AddDataColumn x:TypeArguments="x:Object" AllowDBNull="{x:Null}" AutoIncrement="{x:Null}" Column="{x:Null}" DefaultValue="{x:Null}" MaxLength="{x:Null}" Unique="{x:Null}" ColumnName="Statut" DataTable="[TabContractsBloques]" DisplayName="Ajout de la colonne Statut " sap:VirtualizedContainerService.HintSize="952,220" sap2010:WorkflowViewState.IdRef="AddDataColumn`1_2" />
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_19" Level="Info" Message="[&quot;Itération sur les lignes du TabContractsBloques&quot;]" />
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[TabContractsBloques]" DisplayName="Iteration du TabContractsBloques" sap:VirtualizedContainerService.HintSize="952,5968" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="502.4,5786.4" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:String" Name="contract" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="468.8,176" sap2010:WorkflowViewState.IdRef="LogMessage_20" Level="Info" Message="[&quot;Affectation Num contrat dans un var &quot;]" />
+                    <Assign DisplayName="Affectation Num contrat dans un var " sap:VirtualizedContainerService.HintSize="468.8,113.6" sap2010:WorkflowViewState.IdRef="Assign_4">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[contract]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[CurrentRow("VERTRAG").ToString.Trim]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="468.8,176" sap2010:WorkflowViewState.IdRef="LogMessage_21" Level="Info" Message="[&quot;Gestion des exceptions&quot;]" />
+                    <TryCatch DisplayName="Exception Contrat" sap:VirtualizedContainerService.HintSize="468.8,5260.8" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <TryCatch.Try>
+                        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="467.2,4665.6" sap2010:WorkflowViewState.IdRef="Sequence_32">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_22" Level="Info" Message="[&quot;Retoure a la fenetre initial de SAP&quot;]" />
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click__/n" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_20" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="e50d739d-80a4-45f9-980a-a71f1231cda4" ContentHash="Zcd5tC57JUKMnW7FP1ShMw" CvElementArea="70, 50, 182, 29" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="74010dc3-e073-4763-9344-6c6c3b26c5d5" InformativeScreenshot="177965baf7112c4c2c17204880b007e3.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/qOyqP9GKs0-WgfJStcoFbw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser : table EVER          7 occurrences' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="Input 'Input 'Edit'(2)'" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Target>
+                                  <uix:TargetAnchorable CVScreenId="473c0e5b-0c3d-4c7b-b803-7c1630f4a1e0" ContentHash="tVYXSlfFUkKPv0Bohukv7Q" CvElementArea="70, 50, 182, 29" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="ee03327b-f4f5-4054-a94a-9c68d88c178b" InformativeScreenshot="2cd9ed8c440a8cb8d91523e5f12f68be.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/eTvWF7fXgUupiTzrZIskgQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser : table EVER          7 occurrences' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                </uix:VerifyExecutionOptions.Target>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Ecrire_/n" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Text="/n" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="ae18f255-87b0-487a-bd66-f509400b4ecb" ContentHash="S8gNx3kwTEiWElTzcZyIvw" CvElementArea="70, 50, 182, 28" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="ec6aa91a-427d-4bb9-b862-7aa2b791dfed" InformativeScreenshot="0d28518c6a44f76aaf0c5f469580bf20.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/boLaGgTGhkubSXAunBj_5A" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser - table EVER : écran de sélection' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Button_Enter_/n" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_6" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+                            <uix:NKeyboardShortcuts.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NKeyboardShortcuts.VerifyOptions>
+                          </uix:NKeyboardShortcuts>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_23" Level="Info" Message="[&quot;Saisie du code E521 dans le champ SAP&quot;]" />
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click_ES21" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_21" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="9d300008-5690-4059-bddf-9b24628b6ee8" ContentHash="8fEUaihV7EuEL9UXFz8O9A" CvElementArea="70, 50, 182, 29" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="e2a2218b-4280-4aad-9b60-08fa2d8ce29d" InformativeScreenshot="fbe0e9cc37f311f9dffe84651f43d6af.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/fpN3H6IHMkuVgK-waMsJRQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP Easy Access' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="Input 'Input 'Edit'(1)'" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Target>
+                                  <uix:TargetAnchorable CVScreenId="8fd40101-e32e-4529-a238-a957f61d4ced" ContentHash="apSl_Y-sc060ggh_FO5K1g" CvElementArea="70, 50, 182, 29" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="a9d48dbb-7290-436b-96e1-a1f31c38540e" InformativeScreenshot="fbe0e9cc37f311f9dffe84651f43d6af.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/mGPH1Xx1s0SbaNxA_KqB2A" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP Easy Access' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                                </uix:VerifyExecutionOptions.Target>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Ecrire_ES21" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Text="ES21" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable CVScreenId="bb942252-6a5a-4afd-8e29-8142ee3953b7" ContentHash="Syr04qhmb02ZYgsbI3tmTQ" CvElementArea="70, 50, 182, 29" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="5e9502b6-9753-4364-8eca-40668a11fb8c" InformativeScreenshot="fbe0e9cc37f311f9dffe84651f43d6af.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/r1ACNParVkWVNTfJ31S7JA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP Easy Access' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Enter_ES21" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+                            <uix:NKeyboardShortcuts.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NKeyboardShortcuts.VerifyOptions>
+                          </uix:NKeyboardShortcuts>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_24" Level="Info" Message="[&quot;Vérification de chaque contrat dans le TabContractsBloques &quot;]" />
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click_Contrat" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_22" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="0a60030a-852a-4f10-a5b1-d628751c8141" ContentHash="7CsKWn7CxUuH-kEtRlZBmg" CvElementArea="198, 236, 111, 26" CvType="InputBox" DesignTimeRectangle="198, 236, 111, 26" ElementType="InputBox" Guid="30b7a4a3-542d-4109-bbc4-d14bbac2bc5c" InformativeScreenshot="478fbe9aa889ee525d3fc88633b2cf34.png" IsResponsive="True" Reference="C1Rgj-MlpEOsuF2ADk-k9w/aOxK2PQMd0-HEXiXOd7V1Q" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat : écran initial' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="0a60030a-852a-4f10-a5b1-d628751c8141" CvTextArea="40, 241, 55, 16" CvTextArgument="Contrat" CvType="Text" DesignTimeRectangle="40, 241, 55, 16" ElementType="Text" Guid="8c78d21d-4381-4039-870d-03faa34ca497" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="Input 'Contrat'" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Target>
+                                  <uix:TargetAnchorable CVScreenId="0a60030a-852a-4f10-a5b1-d628751c8141" ContentHash="Jqi3PEH4bE2Sk1IBxA1yaA" CvElementArea="198, 236, 111, 26" CvType="InputBox" DesignTimeRectangle="198, 236, 111, 26" ElementType="InputBox" Guid="71360eb4-a6e7-442d-babf-b9992d01c83c" InformativeScreenshot="b96ec7fc3e7e140a67d4bafd2985f9e3.png" IsResponsive="True" Reference="C1Rgj-MlpEOsuF2ADk-k9w/tmrFw_9_akaek9NH4NyiRA" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat : écran initial' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target CVScreenId="0a60030a-852a-4f10-a5b1-d628751c8141" CvTextArea="40, 241, 55, 16" CvTextArgument="Contrat" CvType="Text" DesignTimeRectangle="40, 241, 55, 16" ElementType="Text" Guid="222fa2f8-83f6-4536-a30d-5a521d959912" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                  </uix:TargetAnchorable>
+                                </uix:VerifyExecutionOptions.Target>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Ecrire_Num_Contrat" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Text="[contract]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable ContentHash="9KHsuzsUrkqRO_NoI9a-RA" DesignTimeRectangle="200, 237, 129, 25" ElementType="InputBox" FullSelectorArgument="&lt;sap id='usr/ctxtEVERD-VERTRAG' /&gt;" Guid="8f70728d-4d7f-408e-8e60-0606ee87fc1f" InformativeScreenshot="c49f15df9d97f5708a3dc34be51c3c4a.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/PTzlrqs4akCBwQpQsc2drQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat : écran initial' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NTypeInto.Target>
+                            <uix:NTypeInto.VerifyOptions>
+                              <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              </uix:VerifyExecutionTypeIntoOptions>
+                            </uix:NTypeInto.VerifyOptions>
+                          </uix:NTypeInto>
+                          <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Enter_Contrat" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_8" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5">
+                            <uix:NKeyboardShortcuts.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NKeyboardShortcuts.VerifyOptions>
+                          </uix:NKeyboardShortcuts>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_25" Level="Info" Message="[&quot;Annulation du blockage de contrat &quot;]" />
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click_Page2_contrat" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_23" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="4a137ad6-ade3-415e-8f4e-7d62074d8a61" ContentHash="Xfps_WTKKkS3RK23tRwSgg" CvElementArea="141, 264, 81, 26" CvTextArea="152, 270, 50, 17" CvTextArgument="Page 2" CvType="Button" DesignTimeRectangle="141, 264, 81, 26" ElementType="Button" Guid="33740cbb-d408-406d-b2a1-ccfd55ad93a9" InformativeScreenshot="08551f75f8da6791d96b643c9ea5d095.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/q9K-qKqx30KUh0DUlBM9-w" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat:  53' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                                    <uix:Target CVScreenId="4a137ad6-ade3-415e-8f4e-7d62074d8a61" CvElementArea="199, 236, 50, 26" CvType="InputBox" DesignTimeRectangle="199, 236, 50, 26" ElementType="InputBox" Guid="d3e48d55-93a5-4d12-a1ef-69a1e2fd54b0" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                    <uix:Target CVScreenId="4a137ad6-ade3-415e-8f4e-7d62074d8a61" CvElementArea="199, 210, 30, 25" CvType="InputBox" DesignTimeRectangle="199, 210, 30, 25" ElementType="InputBox" Guid="3551dc36-e1ae-46e7-91a1-1eeda326ae59" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click_MotBlocCalcFact_Contrat" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_25" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="50213824-3313-4fd2-b9be-7789575bf383" ContentHash="MN8-0jf5MkaD6d8seSV_eA" CvElementArea="219, 372, 30, 24" CvType="InputBox" DesignTimeRectangle="219, 372, 30, 24" ElementType="InputBox" Guid="b3f7e7f0-1d28-484e-a0ef-3253dab9c94a" InformativeScreenshot="c897a56b5bcfb43a2ee3052f91dc0510.png" IsResponsive="True" Reference="C1Rgj-MlpEOsuF2ADk-k9w/z9QJSE-OWkGBbLqtYCjevQ" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat:  53' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="50213824-3313-4fd2-b9be-7789575bf383" CvTextArea="60, 376, 115, 16" CvTextArgument="MotBlocCalcFact" CvType="Text" DesignTimeRectangle="60, 376, 115, 16" ElementType="Text" Guid="56bf95b4-1710-430c-83fd-c8a5445df2ff" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Button_Annulation_Bloc" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_10" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][k(Del)][u(hk)][d(hk)][k(enter)][u(hk)]" Version="V5">
+                            <uix:NKeyboardShortcuts.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NKeyboardShortcuts.VerifyOptions>
+                          </uix:NKeyboardShortcuts>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_26" Level="Info" Message="[&quot;Enregistrement de l’annulation du blocage&quot;]" />
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click_Pour_Enregistrement " HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_26" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="538018ff-8130-48e2-88a4-a8edfd51c827" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="b7fd72df-a31c-4edb-af36-f5630877a548" ContentHash="3bbsqv3gs0ewVyZSaSgDPg" CvElementArea="69, 50, 182, 28" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="4351b054-a69e-44b8-b0d3-f363767f6d28" InformativeScreenshot="1b48d6b1496ec41b89417481728728da.png" Reference="C1Rgj-MlpEOsuF2ADk-k9w/9IeFg9lhe0a0DLeDzEwXLw" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat : écran initial' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                            <uix:NClick.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NClick.VerifyOptions>
+                          </uix:NClick>
+                          <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Button_Enregistrer" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="433.6,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_11" Shortcuts="[d(hk)][k(Tab)][u(hk)][d(hk)][k(Tab)][u(hk)][d(hk)][k(Enter)][u(hk)]" Version="V5">
+                            <uix:NKeyboardShortcuts.VerifyOptions>
+                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                <uix:VerifyExecutionOptions.Retry>
+                                  <InArgument x:TypeArguments="x:Boolean" />
+                                </uix:VerifyExecutionOptions.Retry>
+                                <uix:VerifyExecutionOptions.Timeout>
+                                  <InArgument x:TypeArguments="x:Double" />
+                                </uix:VerifyExecutionOptions.Timeout>
+                              </uix:VerifyExecutionOptions>
+                            </uix:NKeyboardShortcuts.VerifyOptions>
+                          </uix:NKeyboardShortcuts>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_27" Level="Info" Message="[&quot;Mise à jour de la colonne Status avec la valeur ‘Succès'&quot;]" />
+                          <Assign DisplayName="Affectation_Sucess" sap:VirtualizedContainerService.HintSize="433.6,104.8" sap2010:WorkflowViewState.IdRef="Assign_7">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:Object">[CurrentRow("Statut")]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:Object">["sucess"]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </TryCatch.Try>
+                      <TryCatch.Catches>
+                        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                          <ActivityAction x:TypeArguments="s:Exception">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="467.2,340.8" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_28" Level="Info" Message="[&quot;Mise à jour de la colonne Status avec la valeur ‘Echec'&quot;]" />
+                              <Assign DisplayName="Affectation_Echec" sap:VirtualizedContainerService.HintSize="433.6,104.8" sap2010:WorkflowViewState.IdRef="Assign_8">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Object">[CurrentRow("Statut")]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Object">["Echec"]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                            </Sequence>
+                          </ActivityAction>
+                        </Catch>
+                      </TryCatch.Catches>
+                      <TryCatch.Finally>
+                        <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="467.2,89.6" sap2010:WorkflowViewState.IdRef="Sequence_34">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </TryCatch.Finally>
+                    </TryCatch>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+            </ui:ForEachRow>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,176" sap2010:WorkflowViewState.IdRef="LogMessage_30" Level="Info" Message="[&quot;Lancement Du fichier Excel &quot;]" />
+            <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Démarrage du processus d’automatisation Excel" sap:VirtualizedContainerService.HintSize="952,1390.4" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_3">
+              <ueab:ExcelProcessScopeX.Body>
+                <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="534.4,1272" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="500.8,176" sap2010:WorkflowViewState.IdRef="LogMessage_31" Level="Info" Message="[&quot;utilisation du Fichier Excel &quot;]" />
+                    <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Utiliser un fichier Excel" sap:VirtualizedContainerService.HintSize="500.8,1036" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_3" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="C:\Users\HP\Desktop\TabcontractsBloquésExcel.xlsx">
+                      <ueab:ExcelApplicationCard.Body>
+                        <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="467.2,743.2" sap2010:WorkflowViewState.IdRef="Sequence_36">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_32" Level="Info" Message="[&quot;Effacement de la feuille Excel précédente &quot;]" />
+                            <ueab:ClearRangeX DisplayName="Effacement de la feuille Excel" HasHeaders="True" sap:VirtualizedContainerService.HintSize="433.6,148" sap2010:WorkflowViewState.IdRef="ClearRangeX_1" TargetRange="[Excel.Sheet(&quot;Feuil1&quot;)]" />
+                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_33" Level="Info" Message="[&quot;Affichage du TabContractsBloques dans Excel &quot;]" />
+                            <ueab:WriteRangeX Destination="[Excel.Sheet(&quot;Feuil1&quot;).Range(&quot;A1&quot;)]" DisplayName="Exporter le DataTable vers Excel" sap:VirtualizedContainerService.HintSize="433.6,183.2" sap2010:WorkflowViewState.IdRef="WriteRangeX_7" IgnoreEmptySource="False" Source="[TabContractsBloques]" />
+                          </Sequence>
+                        </ActivityAction>
+                      </ueab:ExcelApplicationCard.Body>
+                    </ueab:ExcelApplicationCard>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelProcessScopeX.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ueab:ExcelProcessScopeX>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="952,168.8" sap2010:WorkflowViewState.IdRef="LogMessage_35" Level="Info" Message="[&quot;Fin Du Workflow &quot;]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NSAPLogon.Body>
+      <uix:NSAPLogon.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" Arguments="IDH" FilePath="C:\Program Files\SAP\FrontEnd\SAPGUI\saplogon.exe" Version="V2" />
+      </uix:NSAPLogon.TargetApp>
+    </uix:NSAPLogon>
+  </Sequence>
+</Activity>

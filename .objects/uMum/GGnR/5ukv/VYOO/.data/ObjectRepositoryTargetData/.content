@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yC-uh2m35EWSS8ShDvP4fA" Reference="C1Rgj-MlpEOsuF2ADk-k9w/VYOO0MjT80S8JN0wkyhSBQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f3fddc5a-1b72-472a-ad6d-16765d4c9e3e" CvTextArea="47, 131, 969, 18" CvTextArgument="IDH IDH luna.iliadeconsulting.c... 00 /H/sap.i" CvType="Text" DesignTimeRectangle="42, 131, 1087, 20" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlid='1008' /&gt;&lt;ctrl name='IDH' role='list item' /&gt;" Guid="8e7b0907-d10c-4bc6-b1fb-f34577317ced" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 800' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3bc3b6c8-b28e-4a6e-87fd-f0bcfde337ea" CvTextArea="47, 131, 1082, 20" CvTextArgument="IDH IDH luna.iliadeconsulting.c... 00 /H/sap.iliadeconsultin..." CvType="Text" DesignTimeRectangle="18, 129, 3160, 23" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd ctrlid='1008' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;ctrl name='IDH' role='list item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='IDH' /&gt;" Guid="8a7435e8-33d5-4eb0-b7f7-01f228d6cb41" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="02439f04a2f8d6e4ce5e7f604669cce4.png" xmlns="">0833kcxATE0qM1mh1JAhunw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

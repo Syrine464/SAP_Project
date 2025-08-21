@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element 'Shell shell'",
+  "Type": "Element",
+  "Id": "PC02kzCXXkq7BQ3aiZKm5g",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/PC02kzCXXkq7BQ3aiZKm5g",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/zcZLZxiMUEmIKffr6tKUaA",
+  "Created": "2025-08-19T15:47:07.0432001Z",
+  "Updated": "2025-08-19T15:47:07.0432001Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

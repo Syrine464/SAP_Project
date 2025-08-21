@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Zcd5tC57JUKMnW7FP1ShMw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e50d739d-80a4-45f9-980a-a71f1231cda4" CvElementArea="70, 50, 182, 29" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="74010dc3-e073-4763-9344-6c6c3b26c5d5" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser : table EVER          7 occurrences' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="177965baf7112c4c2c17204880b007e3.png" xmlns="">09dZNT3cl902B2R6I6h8ODw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

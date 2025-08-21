@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Jqi3PEH4bE2Sk1IBxA1yaA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="0a60030a-852a-4f10-a5b1-d628751c8141" CvElementArea="198, 236, 111, 26" CvType="InputBox" DesignTimeRectangle="198, 236, 111, 26" ElementType="InputBox" Guid="71360eb4-a6e7-442d-babf-b9992d01c83c" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat : écran initial' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0a60030a-852a-4f10-a5b1-d628751c8141" CvTextArea="40, 241, 55, 16" CvTextArgument="Contrat" CvType="Text" DesignTimeRectangle="40, 241, 55, 16" ElementType="Text" Guid="222fa2f8-83f6-4536-a30d-5a521d959912" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b96ec7fc3e7e140a67d4bafd2985f9e3.png" xmlns="">08Gu3jMzNh0m0jXkak_BFag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "OkCodeField okcd(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "IGRQtvOyikKGIwilEWasiQ",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/IGRQtvOyikKGIwilEWasiQ",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/W4tMDa9ic0aO26g0aSoRcg",
+  "Created": "2025-08-19T14:09:55.1253012Z",
+  "Updated": "2025-08-19T14:09:55.1253012Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

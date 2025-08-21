@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="S8gNx3kwTEiWElTzcZyIvw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ae18f255-87b0-487a-bd66-f509400b4ecb" CvElementArea="70, 50, 182, 28" CvType="InputBox" DesignTimeRectangle="74, 54, 151, 21" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="ec6aa91a-427d-4bb9-b862-7aa2b791dfed" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser - table EVER : écran de sélection' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0d28518c6a44f76aaf0c5f469580bf20.png" xmlns="">0aA0RrAjG7kquOIr-7TC2yQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

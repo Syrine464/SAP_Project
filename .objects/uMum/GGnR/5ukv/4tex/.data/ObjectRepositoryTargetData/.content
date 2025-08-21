@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="b2ay746V8k2ax5JloC8c6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="05eb963e-9b51-42b9-9589-b11bdb76a2cc" CvElementArea="229, 263, 130, 26" CvType="InputBox" DesignTimeRectangle="229, 263, 130, 26" ElementType="InputBox" Guid="098fcd1c-a02b-4c9f-b9b8-34fa82acc66d" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="05eb963e-9b51-42b9-9589-b11bdb76a2cc" CvTextArea="41, 268, 66, 15" CvTextArgument="MotPasse" CvType="Text" DesignTimeRectangle="41, 268, 66, 15" ElementType="Text" Guid="c42dd6c3-1757-44c1-a63c-d9e98ced27af" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="174c23e065fd18b2c9086f5d15906158.png" xmlns="">0kz-IspOUy0ud45OGT-6b6A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

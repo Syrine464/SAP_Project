@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MQahAK3mHEaaY5x8F3Au3Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="8, 0, 843, 527" FullSelectorArgument="&lt;ctrl name='Connexion - Microsoft Edge' role='pane' /&gt;&lt;ctrl idx='3' role='pane' /&gt;" Guid="5ce31acd-39ea-4bf5-b64a-6a475c87d569" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Connexion et 3 pages de plus - Personnel – Microsoft​ Edge' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fab9bd5a9052e975f4cb6105bdcadbe5.png" xmlns="">0PZ5a1DaSc0ypL6S-J-22MA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

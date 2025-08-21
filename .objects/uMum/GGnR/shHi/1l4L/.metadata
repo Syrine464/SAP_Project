@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button 'Passer à SAP GUI'",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "1l4Ld5Uo2U6BLLLwuf8MMg",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/1l4Ld5Uo2U6BLLLwuf8MMg",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/shHi_ZApG0SdqDv0yoIdpA",
+  "Created": "2025-08-19T14:46:00.6216208Z",
+  "Updated": "2025-08-19T14:46:00.6216208Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TextField Nom d'utilisa…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "HcfOPfmZnUu9bZBWIp7DIQ",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/HcfOPfmZnUu9bZBWIp7DIQ",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/qiTHnaZwY0eL_DweyzEIGg",
+  "Created": "2025-08-19T09:44:30.7034796Z",
+  "Updated": "2025-08-19T09:44:30.7034796Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

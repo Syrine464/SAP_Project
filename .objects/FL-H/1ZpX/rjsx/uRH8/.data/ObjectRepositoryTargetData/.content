@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0wOJD8WVMUeQJO1TpqvpZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e88e99cc-55af-46f3-95d8-1a9121130c6d" CvElementArea="804, 13, 24, 23" CvType="CloseButton" DesignTimeRectangle="788, 0, 58, 50" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Connexion - Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Fermer' role='push button' /&gt;" Guid="921d3cc3-74b0-4525-98e6-acc1dee5a329" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Connexion et 3 pages de plus - Personnel – Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b07e5d612f151519182ee4ce4d3796b4.png" xmlns="">08v98F_rRUE2-h4oyw9s52Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

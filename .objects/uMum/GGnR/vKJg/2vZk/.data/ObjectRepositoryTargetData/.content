@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mK6JhEfoqk2smHXynC-JTA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="94, 371, 45, 27" FullSelectorArgument="&lt;sap id='shellcont[1]/shell/shellcont[1]/shell' relpath='Jobs' /&gt;&lt;sap itemId='Task' /&gt;" Guid="a9881944-5a51-481e-bd4d-c24671bd997c" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Aperçu' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="995b2b10cf309528487c524af92ec784.png" xmlns="">0JxQcCInfakKFpsf97YTJEA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

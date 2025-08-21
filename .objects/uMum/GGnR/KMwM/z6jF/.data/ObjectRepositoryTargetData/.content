@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gD2QRfSjsEmJ1bnKwP3hkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 653, 261" Guid="c2882ee7-dbe0-4394-acbe-ecce32b79fd4" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Sécurité SAP GUI' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f90408662691ef61b662e6abc571c54a.png" xmlns="">0VSbZG_WSyUKJSdsR34yetQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

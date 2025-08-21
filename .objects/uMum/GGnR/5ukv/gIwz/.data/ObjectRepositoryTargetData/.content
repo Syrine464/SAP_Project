@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="agvAbWw-yEKWk1GWQKjNUg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c664c3d3-fa28-4021-a573-ae826edf2694" CvElementArea="35, 139, 23, 24" CvType="Icon" DesignTimeRectangle="36, 139, 24, 26" ElementType="Button" FullSelectorArgument="&lt;wnd cls='Afx:*' title='AppToolbar' /&gt;&lt;wnd cls='Button' /&gt;" Guid="999b01cf-e61f-457c-922b-f8109dca5362" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABwAAAAeCAYAAAA/xX6fAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAEwSURBVEhL7ZQ7TsNAFEWzEHaCRM0WKFyjICQqChoidgCLAMIC6FgCEitwT+UNuDC6Ix30dHkOA4RoijzpyNHz+B7Px1m89e/TLll447/ZC7dOlbDruhQfV8Os8Hp1U1Dw4/ppGoZhovq+Lz3dY5w/P0cbQkQiiuhRukevVpoKFaBZiFiE0x/HsUgRe07GFyFLmJULY7HEnue0IcwCVZuE6mlpH17Wn3j2rDAr9Zdn5wXEcSyyo8vj6eT2sJBJU2E2g3giOVARZFfPB+Uq2hX6ofG94YViH5mW8vTuouDZqRAp31fcm/jm3kem3573rVD/Gi5T4P3rsoBUV3ospWc5bQiRIo5SxMjo1cg2CiMS+35FETP25zKqhOAnElGtTLQtBKQ/EcGvhH9hL9w6Oxd+AM2XD/6CmgEvAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser - table EVER : écran de sélection' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="-2" Y="-4" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="3c1c5fc3d5e3bf6f87a87b474af1d767.png" xmlns="">0UMY6Qvrs5kiHznu2AMW1jQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

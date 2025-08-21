@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uAyI17nRTkGACZ7JsgwEUQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8c8f129d-2be1-49a0-8763-fc1d83f606d6" CvTextArea="45, 108, 971, 18" CvTextArgument="IB1 IB1 karen.iliadeconsulting.... 00 /H/sap.i" CvType="Text" DesignTimeRectangle="41, 108, 975, 18" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlid='1008' /&gt;&lt;ctrl name='IB1' role='list item' /&gt;" Guid="75a8cbf7-7e3f-4129-a342-b7a375d76655" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 800' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8c8f129d-2be1-49a0-8763-fc1d83f606d6" CvTextArea="45, 108, 971, 18" CvTextArgument="IB1 IB1 karen.iliadeconsulting.... 00 /H/sap.i" CvType="Text" DesignTimeRectangle="18, 106, 3160, 23" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd ctrlid='1008' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;ctrl name='IB1' role='list item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='IB1' /&gt;" Guid="3e26a767-e07d-40c3-b223-9fa6e8dd049c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="03689faab1e81aae4770d75d12df10f6.png" xmlns="">0WyCFWodot0SObKEhUsHGtg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

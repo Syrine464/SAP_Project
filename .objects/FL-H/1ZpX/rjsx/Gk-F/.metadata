@@ -1,0 +1,13 @@
+﻿{
+  "Name": "pane",
+  "Type": "Element",
+  "Id": "Gk-FKePEw0-ga-HYW6sPPw",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/Gk-FKePEw0-ga-HYW6sPPw",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/rjsxDRNE6EWhSFu40CoCwA",
+  "Created": "2025-08-19T14:11:37.2006208Z",
+  "Updated": "2025-08-19T14:11:37.2006208Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

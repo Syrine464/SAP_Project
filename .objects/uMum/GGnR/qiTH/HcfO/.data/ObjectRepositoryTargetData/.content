@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-o8CamxnL0e52cR1daw09g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e060c845-e1a7-48d8-bee3-470c86e3267c" CvElementArea="228, 236, 131, 25" CvType="InputBox" DesignTimeRectangle="230, 237, 129, 25" ElementType="InputBox" FullSelectorArgument="&lt;sap id='usr/txtRSYST-BNAME' /&gt;" Guid="b00e9823-00b3-4c08-a727-8aff0663b9b6" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="267fefdc52fb8d08be1feb50ff3a17ca.png" xmlns="">0FD_DpA8yw02W-_GVkPOW0g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

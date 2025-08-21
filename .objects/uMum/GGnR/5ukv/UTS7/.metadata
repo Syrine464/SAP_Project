@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Continuer cette procédu…",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "UTS7H8GhmES-xgkA0HxLmA",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/UTS7H8GhmES-xgkA0HxLmA",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/5ukv6t9Nw0yCd6c4CoNTrA",
+  "Created": "2025-08-14T13:22:35.6271309Z",
+  "Updated": "2025-08-14T13:22:35.6271309Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

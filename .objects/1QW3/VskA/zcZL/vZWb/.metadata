@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Exécuter",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "vZWb53ktAECRnJzp9XD4Fw",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/vZWb53ktAECRnJzp9XD4Fw",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/zcZLZxiMUEmIKffr6tKUaA",
+  "Created": "2025-08-19T15:55:14.1763939Z",
+  "Updated": "2025-08-19T15:55:14.1763939Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

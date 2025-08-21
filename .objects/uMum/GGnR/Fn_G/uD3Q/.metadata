@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SimpleContainer 1",
+  "Type": "Element",
+  "Id": "uD3QlMf3S0m3A9ZnCkqcIg",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/uD3QlMf3S0m3A9ZnCkqcIg",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/Fn_GlYwB2kOMCRwFtDlKgA",
+  "Created": "2025-08-19T13:41:25.1566532Z",
+  "Updated": "2025-08-19T13:41:25.1566532Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button 'Fermer'",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "G6-9do6lPk-UJ__0HKRC9Q",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/G6-9do6lPk-UJ__0HKRC9Q",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/CFWiBPUnIkCMzUoqtFDDtw",
+  "Created": "2025-08-19T13:36:28.0869896Z",
+  "Updated": "2025-08-19T13:36:28.0869896Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

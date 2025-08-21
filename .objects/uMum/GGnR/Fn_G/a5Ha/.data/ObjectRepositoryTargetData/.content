@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DrCHv2jJPUSuSq4hLNnV7w" Reference="C1Rgj-MlpEOsuF2ADk-k9w/a5HaMLk9J0maFJ6Q27Oj7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="444, 545, 26, 26" ElementType="Button" FullSelectorArgument="&lt;sap id='tbar[0]/btn[0]' /&gt;" Guid="2f4ef273-fb71-44aa-82a2-fec0e8482ab9" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Copyright' idx='*' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cfa40750ee7f6ed4d9fc5bc75d017b35.png" xmlns="">0zgmN7FeX60q1NODyQUyaJQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

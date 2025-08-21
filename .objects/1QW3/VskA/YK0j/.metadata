@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Editeur SQL",
+  "Type": "Screen",
+  "Id": "YK0j-NYOx0WSmTNq0hzESQ",
+  "Reference": "C1Rgj-MlpEOsuF2ADk-k9w/YK0j-NYOx0WSmTNq0hzESQ",
+  "ParentRef": "C1Rgj-MlpEOsuF2ADk-k9w/VskA8HN3IUWRwKCEDwjGQQ",
+  "Created": "2025-08-20T09:03:30.2351992Z",
+  "Updated": "2025-08-20T09:03:30.2351992Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="p74DKN8KXEqNlFxZwynxSA" Reference="C1Rgj-MlpEOsuF2ADk-k9w/2yq6mlGxjk-DjN2oxuPpcg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="0bc87875-6fba-4163-bfb3-bf2f34d4c978" CvElementArea="773, 677, 28, 29" CvType="Button" DesignTimeRectangle="776, 680, 26, 26" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='400' title='AppToolbar' /&gt;&lt;wnd ctrlid='111' /&gt;" Guid="6c52f8d2-1e21-4436-9de6-c734694dbe8e" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Info licence en cas de connexion multiple' idx='*' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.WaitForReadyArgument>
+        <p:InArgument x:TypeArguments="NWaitForReady">
+          <p:Literal x:TypeArguments="NWaitForReady" Value="Interactive" />
+        </p:InArgument>
+      </TargetAnchorable.WaitForReadyArgument>
+      <imageRef attrName="InformativeScreenshot" originalValue="3dd782c5fdda4b51a864c1ecc9149f6f.png" xmlns="">0WsPoQB6720SjIKFMyCniiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

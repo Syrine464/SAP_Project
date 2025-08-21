@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="H3qVbB0wsUSWKBa-AU5sUQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="97d742ff-8a7c-4f90-b89a-1ddb8a170b85" CvElementArea="4, 312, 19, 20" CvType="RadioButton" DesignTimeRectangle="4, 312, 19, 20" ElementType="RadioButton" Guid="9d18e9a2-ac00-466b-8145-04528dcbc755" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='Info licence en cas de connexion multiple' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="97d742ff-8a7c-4f90-b89a-1ddb8a170b85" CvTextArea="23, 313, 526, 19" CvTextArgument="Continuer cette procédure de connexion sans quitter les sessions ouvertes." CvType="Text" DesignTimeRectangle="23, 313, 526, 19" ElementType="Text" Guid="86881ea5-ccf8-425e-bf39-548edc7a67d4" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="-1" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="eb53dc290260f5d4c0e56e3b434ecbaf.png" xmlns="">0LhaMTT7HXUa5iZKZl9Ghtg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

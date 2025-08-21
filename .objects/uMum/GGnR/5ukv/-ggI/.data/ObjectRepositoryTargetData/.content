@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uUzQyErQG0y9rKiDqNtxGA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="dc495447-b5b6-4f63-aa39-755397e2e54b" CvTextArea="47, 131, 1082, 20" CvTextArgument="IDH IDH luna.iliadeconsulting.c... 00 /H/sap.iliadeconsultin..." CvType="Text" DesignTimeRectangle="18, 129, 3160, 23" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlid='1008' /&gt;&lt;ctrl name='IDH' role='list item' /&gt;" Guid="e0136b86-1845-4f8e-b2b0-a978218f7956" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 800' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4c9a35aaeae1cc404534da9eef620772.png" xmlns="">0Tvjb7IropkS4PZvUaoB4RA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

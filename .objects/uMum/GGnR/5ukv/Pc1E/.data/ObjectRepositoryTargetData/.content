@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uhVMIdUdgUeAO2W9-luvAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="76c1c553-b5a6-4dee-a4fc-067f8f2330f3" CvElementArea="238, 236, 311, 26" CvType="InputBox" DesignTimeRectangle="238, 236, 311, 26" ElementType="InputBox" Guid="14e758c8-e7d3-432a-9ec5-f7d954e5d0a3" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Data Browser : écran initial' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="76c1c553-b5a6-4dee-a4fc-067f8f2330f3" CvTextArea="30, 240, 97, 17" CvTextArgument="Nom de table" CvType="Text" DesignTimeRectangle="30, 240, 97, 17" ElementType="Text" Guid="2d572a0c-50a9-4845-bfec-da43e5da74e1" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b5b44d0eda928bea760a7140007e58aa.png" xmlns="">0QCvLzUSswE-y1Fr_YxqkWA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

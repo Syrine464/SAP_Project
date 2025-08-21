@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xSyxtLEFU0y_q4Mklvm2Qw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="26b058ea-1371-40e0-89dc-ab2eea0d280b" CvElementArea="129, 264, 95, 26" CvTextArea="150, 270, 50, 17" CvTextArgument="Page 2" CvType="Button" DesignTimeRectangle="129, 264, 95, 26" ElementType="Button" Guid="d52e0eb8-de03-409e-acf3-72dc00affd61" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Modifier contrat:  53' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="742b9d49c6c41bdff7f611575daea333.png" xmlns="">0cfOCSCevwEOqd0ET-a5MAg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

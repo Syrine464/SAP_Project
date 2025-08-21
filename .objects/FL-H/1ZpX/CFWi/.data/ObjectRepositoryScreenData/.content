@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="9wwha5dYEUWv_TmhBR9Dpg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-15, 210, 860, 535" BrowserType="Edge" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAABoSURBVDhP7ZBRCsAwCENzdI/mzRzBZrMi/dlvH4RSNSoCFwAW/wQLs0/1P+WaGXD3oN4isxAsIsyTvclCSb40q6EMehXfzElOrqhYjRTLDbq9Ta0NBDcbJi/Kkfqx6l26rdAvO+ly4gENKfOt2H9nqgAAAABJRU5ErkJggg==" Selector="&lt;html app='msedge.exe' title='Connexion' /&gt;" Url="https://sap.iliadeconsulting.com:8167/sap/bc/webdynpro/sap/dba_cockpit?sap-language=FR&amp;WDSTYLE-LABELALIGNMENT=LEFT&amp;sap-wd-DeltaRendering=ON&amp;SYSTEM_ID=IDH&amp;CALLED_BY=SAPGUI&amp;RUN_AS_TOOL=NO&amp;ACTION_ID=101&amp;sap-accessibility=X" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="c47f43d04946a596e6fea795bc46eb96.jpg" xmlns="">0XOvsWF3D80qntpemLxdL8Q</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
